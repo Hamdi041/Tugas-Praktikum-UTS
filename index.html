@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KosVibe - Platform Review Kos Jujur</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="view-home-container" class="app-view active-view">
+        <nav class="navbar navbar-expand-lg navbar-teal shadow-sm">
+            <div class="container">
+                <div class="navbar-brand" onclick="switchView('home')"><i class="bi bi-house-door-fill me-2"></i>KosVibe</div>
+                <div class="ms-auto d-flex align-items-center">
+                    <div class="nav-link active-text" onclick="switchView('home')">Beranda</div>
+                    <a class="nav-link text-white" href="kampus.html">Filter Kampus</a>
+                    <div class="nav-link" onclick="switchView('tulis')">Tulis Review</div>
+                    <a class="nav-link text-white me-2" href="tentang.html">Tentang</a>
+                    <a class="btn btn-orange-nav" href="login.html">Login / Daftar</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container text-center">
+            <h2 class="search-hero-title">Cari Kos Berdasarkan Review Jujur Anak Kampus</h2>
+            <div class="search-wrapper mb-3">
+                <input type="text" class="search-input-custom" placeholder="Ketik nama kampus atau daerah kos...">
+                <button class="btn btn-search-inside" onclick="switchView('kampus')">Cari</button>
+            </div>
+            <div class="quick-links mb-4">
+                <a href="#" onclick="switchView('kampus')">Dekat UI</a>
+                <a href="#" onclick="switchView('kampus')">Dekat ITB</a>
+                <a href="#" onclick="switchView('kampus')">Dekat UGM</a>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <div class="section-divider">-- KOS-KOSAN TRENDING MINGGU INI --</div>
+                    <div class="row g-3">
+                        
+                        <div class="col-md-4">
+                            <div class="trending-card">
+                                <img src="foto/1.jpg" class="kos-card-img" alt="Kos 1">
+                                <div class="trending-card-body">
+                                    <div class="trending-card-title">Kos Darussalam Putri</div>
+                                    <div class="trending-card-sub">Aceh Besar, Darussalam</div>
+                                    <div class="star-rating-orange"><i class="bi bi-star-fill"></i> 4.8 / 5.0</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <div class="trending-card">
+                                <img src="foto/2.jpg" class="kos-card-img" alt="Kos 2">
+                                <div class="trending-card-body">
+                                    <div class="trending-card-title">Kos Hamceko</div>
+                                    <div class="trending-card-sub">Aceh Besar, Tungkop</div>
+                                    <div class="star-rating-orange"><i class="bi bi-star-fill"></i> 4.5 / 5.0</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <div class="trending-card">
+                                <img src="foto/3.jpg" class="kos-card-img" alt="Kos 3">
+                                <div class="trending-card-body">
+                                    <div class="trending-card-title">Pondok Putra Barakah</div>
+                                    <div class="trending-card-sub">Rukoh, Darussalam</div>
+                                    <div class="star-rating-orange"><i class="bi bi-star-fill"></i> 4.2 / 5.0</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="section-divider">-- SPILL TERBARU (LIVE FEED) --</div>
+                    <div class="live-feed-container">
+                        <div class="feed-box" onclick="location.href='login.html'">
+                            <div class="feed-user">@AnakKostSleman (Anonim)</div>
+                            <div class="feed-text">"Bapak kosnya ramah pol, sering dikasih takjil pas puasa..."</div>
+                            <div class="feed-target">@ Pondok Putra Barakah</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="text-center"><div class="container">(c) 2026 KosVibe - Komunitas Mahasiswa</div></footer>
+    </div>
+
+    <div id="view-tulis-container" class="app-view">
+        <nav class="navbar navbar-expand-lg navbar-teal shadow-sm">
+            <div class="container">
+                <div class="navbar-brand" onclick="switchView('home')">KosVibe</div>
+                <div class="ms-auto d-flex align-items-center">
+                    <div class="nav-link" onclick="switchView('home')">Beranda</div>
+                    <div class="nav-link" onclick="switchView('tulis')">Tulis Review</div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container my-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="form-card">
+                        <h4 class="form-title-main mb-3">SPILL JUJUR KOSAN-MU</h4>
+                        <div class="mb-3">
+                            <label class="form-label label-bold-custom">Pilih Nama Properti</label>
+                            <select class="form-select select-custom-box p-2">
+                                <option>Kos Darussalam Putri</option>
+                                <option>Kos Hamceko</option>
+                                <option>Pondok Putra Barakah</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label label-bold-custom">Ulasan Anda</label>
+                            <textarea class="form-control textarea-custom-box p-2" placeholder="Tulis review kosan..."></textarea>
+                        </div>
+                        <button class="btn btn-submit-orange-large" onclick="alert('Review terkirim!')">Kirim Review</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="view-placeholder-container" class="app-view">
+        <nav class="navbar navbar-expand-lg navbar-teal shadow-sm">
+            <div class="container"><div class="navbar-brand" onclick="switchView('home')">KosVibe</div></div>
+        </nav>
+        <div class="container my-5 text-center">
+            <div class="placeholder-page-box shadow-sm">
+                <i id="placeholder-icon" class="bi bi-layers display-1 text-muted mb-3"></i>
+                <h3 id="placeholder-title">Halaman Informasi</h3>
+                <p id="placeholder-desc" class="text-secondary">Deskripsi fitur.</p>
+                <button class="btn btn-dark mt-3" onclick="switchView('home')">Kembali Ke Beranda</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

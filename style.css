@@ -1,0 +1,107 @@
+/* --- THEME COLORS --- */
+:root {
+    --primary-teal: #1cb5a0;
+    --accent-orange: #f27435;
+    --admin-dark-blue: #0f4c5c;
+    --admin-bg-table: #1d4e56;
+    --bg-light: #f4f7f6;
+    --tag-home-bg: #b35a38;
+}
+
+body {
+    
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* --- SINGLE PAGE APPLICATION (SPA) SYSTEM --- */
+.app-view {
+    display: none;
+}
+.app-view.active-view {
+    display: block;
+}
+
+/* --- MAIN NAVBAR --- */
+.navbar-teal {
+    background-color: var(--primary-teal);
+    padding: 12px 0;
+}
+.navbar-teal .navbar-brand {
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+.navbar-teal .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 600;
+    margin: 0 10px;
+    cursor: pointer;
+}
+.navbar-teal .nav-link:hover, .navbar-teal .nav-link.active-text {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+.btn-orange-nav {
+    background-color: var(--accent-orange) !important;
+    color: white !important;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 6px 16px !important;
+    border: none;
+}
+
+/* --- SEARCH HERO PANEL --- */
+.section-divider {
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #49656e;
+    margin: 25px 0 15px 0;
+}
+.search-hero-title { font-weight: 800; color: #112d35; margin-top: 40px; margin-bottom: 20px; }
+.search-wrapper { max-width: 700px; margin: 0 auto; position: relative; }
+.search-input-custom { border: 2px solid #1a4f59; border-radius: 8px; padding: 14px 80px 14px 16px; width: 100%; }
+.btn-search-inside { position: absolute; right: 8px; top: 8px; background-color: var(--accent-orange); color: white; border: none; padding: 6px 18px; border-radius: 6px; font-weight: 600; }
+.quick-links a { color: #1a4f59; text-decoration: underline; font-weight: 600; margin: 0 10px; }
+
+/* --- PROPERTY CARDS FIX --- */
+.trending-card { 
+    background: white; 
+    border: 1px solid #dbe3e6; 
+    border-radius: 8px; 
+    transition: transform 0.2s;
+    overflow: hidden;
+}
+.trending-card:hover { transform: translateY(-3px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.kos-card-img { 
+    height: 160px; 
+    width: 100%; 
+    object-fit: cover; 
+    display: block;
+}
+.trending-card-body { padding: 15px; }
+.trending-card-title { font-size: 1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.trending-card-sub { font-size: 0.85rem; color: #666; margin-bottom: 6px; }
+.star-rating-orange { color: #ffb300; font-size: 0.85rem; font-weight: 600; }
+
+/* --- LIVE FEED COLUMN --- */
+.live-feed-container { background-color: #f7f9fa; border-left: 1px solid #e2ebef; padding-left: 20px; min-height: 400px; }
+.feed-box { background-color: #fffdf2; border: 1px solid #f2edd2; border-radius: 8px; padding: 12px; margin-bottom: 12px; cursor: pointer; }
+.feed-user { color: #0e665c; font-weight: 700; font-size: 0.85rem; }
+.feed-text { font-size: 0.82rem; color: #333; font-style: italic; }
+.feed-target { font-size: 0.8rem; font-weight: 600; text-align: right; color: #555; }
+
+/* --- REVIEW FORM --- */
+.form-card { background: white; border-radius: 8px; border: 1px solid #d3dfdf; padding: 24px; }
+.form-title-main { color: #143e46; font-weight: 800; font-size: 1.4rem; }
+.label-bold-custom { font-weight: 700; font-size: 0.9rem; }
+.select-custom-box, .textarea-custom-box { border: 1.5px solid #bdcbd1; border-radius: 6px; }
+.textarea-custom-box { height: 110px; resize: none; }
+.btn-submit-orange-large { background-color: #e76f41; color: white; font-weight: 700; width: 100%; padding: 10px; border: none; border-radius: 6px; }
+
+/* --- PLACEHOLDER & FOOTER --- */
+.placeholder-page-box { background: white; border-radius: 8px; padding: 60px; text-align: center; border: 1px solid #dce4e6; }
+footer { background-color: #23353d; color: rgba(255, 255, 255, 0.7); font-size: 0.8rem; padding: 12px 0; margin-top: 40px; }
